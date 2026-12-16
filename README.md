@@ -4,7 +4,8 @@
 
 🏆 **Top National Rank in Web Design**  
 💼 **Client Experience:** Delivered real-world WordPress & custom web projects for clients.  
-🌍 **Fluent in English:** 12+ years of study & practice for seamless research and collaboration.
+🌍 📚 English: 12 years of study and practice
+
 
 ---
 
