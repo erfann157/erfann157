@@ -43,3 +43,5 @@ I'm a web developer & junior backend specialist. I build and launch websites thr
 <p align="center">
   <i>"Crafting web solutions with code, creativity, and clean design."</i>
 </p>
+
+https://### 📫 Connect with Me [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/developerfan)
